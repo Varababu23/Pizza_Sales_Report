@@ -9,6 +9,15 @@ This project demonstrates skills in **data visualization, business analytics, an
 
 ---
 
+
+<img width="1313" height="728" alt="image" src="https://github.com/user-attachments/assets/ac861b83-de4f-4cf6-bf6d-1e899c18e8f1" />
+
+
+
+<img width="1316" height="732" alt="image" src="https://github.com/user-attachments/assets/150bbe2e-ffcc-475e-948b-51d30fb60472" />
+
+
+
 ## 🎯 Project Objective
 
 - Analyze total sales performance (revenue, quantity, and total orders).  
